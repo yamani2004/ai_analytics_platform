@@ -1,0 +1,9 @@
+product,category,price,quantity_sold,month,sales
+Laptop,Electronics,1200,50,Jan,10000
+Phone,Electronics,800,120,Jan,40000
+Tablet,Electronics,600,70,Feb,2000
+Headphones,Electronics,150,200,Feb,3000
+Shoes,Fashion,400,90,Mar,6000
+Watch,Fashion,300,60,Mar,12000
+Backpack,Accessories,80,150,Apr,5000
+Camera,Electronics,900,40,Apr,230000

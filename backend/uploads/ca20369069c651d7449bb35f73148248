@@ -1,0 +1,12 @@
+Date,Product,Category,Sales,Quantity,Region
+2024-01-01,iPhone 15,Electronics,1200,1,North
+2024-01-05,MacBook Pro,Electronics,2500,1,West
+2024-01-10,Coffee Maker,Home Appliances,150,2,East
+2024-01-15,Running Shoes,Apparel,120,1,South
+2024-02-01,iPhone 15,Electronics,1200,1,North
+2024-02-12,AirPods,Electronics,250,3,West
+2024-02-20,Office Chair,Furniture,300,1,East
+2024-03-05,MacBook Pro,Electronics,2500,1,West
+2024-03-10,Yoga Mat,Fitness,50,5,South
+2024-03-15,Coffee Maker,Home Appliances,150,2,North
+2024-03-22,Running Shoes,Apparel,120,1,East
